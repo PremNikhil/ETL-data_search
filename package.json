@@ -1,0 +1,24 @@
+{
+  "name": "flowautomate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy:ecs:prod": "./scripts/deploy.prod.sh",
+    "start:docker:orod": "export ssh_prv_key=$(cat ~/.ssh/id_rsa) && export ssh_pub_key=$(cat ~/.ssh/id_rsa.pub) && aws configure export-credentials --profile prod --format env-no-export > .env.docker; docker compose build && docker compose up"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.10.0",
+    "@opensearch-project/opensearch": "^3.5.1",
+    "aws-sdk": "^2.1692.0",
+    "aws4": "^1.13.2",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "http-aws-es": "^6.0.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

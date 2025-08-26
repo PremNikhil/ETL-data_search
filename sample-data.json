@@ -1,0 +1,25 @@
+{
+  "pdfId": "pdf-001",
+  "title": "Introduction to Deep Learning",
+  "paragraphs": [
+    "Deep learning is a subset of machine learning that uses neural networks with many layers.",
+    "Backpropagation is a key algorithm used to train neural networks.",
+    "Activation functions like ReLU and sigmoid introduce non-linearity into the model."
+  ],
+  "tables": [
+    {
+      "headers": ["Technique", "Accuracy", "Speed", "Data Requirements"],
+      "rows": [
+        ["Traditional ML", "80%", "Fast", "Low"],
+        ["Deep Learning", "95%", "Slow", "High"]
+      ]
+    }
+  ],
+  "images": [
+    {
+      "altText": "Diagram of a 3-layer neural network",
+      "page": 1,
+      "filePath": "s3://pdf-assets/pdf-001/image1.png"
+    }
+  ]
+}
